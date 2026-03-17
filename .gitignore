@@ -1,0 +1,13 @@
+debug.log
+*.ps1
+*.sql
+stockProject/testData
+stockProject/testCharts
+.vscode
+/test
+*.bak
+*.dir
+*.pyc
+*.dat
+*.sh
+/stockProject/static
